@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دفتري - محاسبة شخصية</title>
+<meta name="theme-color" content="#10243e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1 id="title">دفتري</h1><select id="currency" aria-label="عملة العرض"></select></header>
+<main id="view">جارٍ التحميل…</main>
+<button id="fab" aria-label="إضافة معاملة">+</button>
+<nav id="nav">
+<a href="#home">الرئيسية</a><a href="#tx">المعاملات</a><a href="#accounts">الحسابات</a><a href="#reports">التقارير</a><a href="#settings">الإعدادات</a>
+</nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+<script src="js/utils.js"></script>
+<script src="js/db.js"></script>
+<script src="js/modules/accounts.js"></script>
+<script src="js/modules/transactions.js"></script>
+<script src="js/modules/reports.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

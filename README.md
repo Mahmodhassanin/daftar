@@ -1,2 +1,5 @@
-# daftar
-accounting
+# دفتري
+
+للتجربة: افتح index.html مباشرة.
+للعمل دون اتصال والتثبيت على الهاتف: شغّل `python -m http.server 8000` وافتح http://localhost:8000 ، أو ارفع المجلد إلى استضافة HTTPS (مثل GitHub Pages).
+خذ نسخة احتياطية JSON من الإعدادات بانتظام.
