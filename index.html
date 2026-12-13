@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header><h1 id="title">دفتري</h1><select id="currency" aria-label="عملة العرض"></select></header>
+<header><h1 id="title">دفتري</h1><div class="actions"><button data-act="sync">مزامنة</button><select id="currency" aria-label="عملة العرض"></select></div></header>
 <main id="view">جارٍ التحميل…</main>
 <button id="fab" aria-label="إضافة معاملة">+</button>
 <nav id="nav">
@@ -23,6 +23,7 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" crossorigin="anonymous"></script>
 <script src="js/utils.js"></script>
 <script src="js/db.js"></script>
+<script src="js/sync.js"></script>
 <script src="js/modules/accounts.js"></script>
 <script src="js/modules/transactions.js"></script>
 <script src="js/modules/reports.js"></script>
